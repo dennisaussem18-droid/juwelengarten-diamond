@@ -1,0 +1,19 @@
+{
+ "id": "./",
+ "name": "Juwelengarten · Diamond Painting",
+ "short_name": "Juwelengarten",
+ "description": "100 Diamond-Painting-Motive, eigene Kollektionen und dein persönlicher Spielfortschritt.",
+ "lang": "de",
+ "start_url": "./?v=1.0.0",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait-primary",
+ "background_color": "#10121f",
+ "theme_color": "#121322",
+ "categories": ["games", "entertainment", "lifestyle"],
+ "icons": [
+  {"src":"icon-192.png?v=1.0.0","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"icon-512.png?v=1.0.0","sizes":"512x512","type":"image/png","purpose":"any"},
+  {"src":"maskable-512.png?v=1.0.0","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
