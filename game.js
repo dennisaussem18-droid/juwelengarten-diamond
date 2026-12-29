@@ -48,4 +48,4 @@ board.addEventListener("lostpointercapture",e=>endPointer(e.pointerId,true));
 board.addEventListener("wheel",e=>{e.preventDefault();let p=point(e);setZoom(zoom*(e.deltaY<0?1.15:1/1.15),p.x,p.y)},{passive:false});
 renderGallery();
 $("myArtwork").onclick=()=>{if(current){$("back").click();setFilter("Kunstwerke")}};
-$("previewMotif").onclick=()=>{if(current)showMotifPreview(current)};$("closePreview").onclick=()=>$("motifDialog").close();
+$("closePreview").onclick=()=>$("motifDialog").close();
